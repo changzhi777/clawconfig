@@ -1,0 +1,45 @@
+{
+  "name": "clawconfig",
+  "version": "1.0.0",
+  "description": "OpenClaw 配置备份与迁移工具",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "clawconfig": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "openclaw",
+    "backup",
+    "migration",
+    "cli"
+  ],
+  "author": "BB Kid",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "execa": "^8.0.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^13.0.6",
+    "inquirer": "^9.2.0",
+    "ora": "^8.0.0",
+    "tar": "^7.5.13"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.0",
+    "@types/inquirer": "^9.0.0",
+    "@types/node": "^20.0.0",
+    "@types/tar": "^7.0.87",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
